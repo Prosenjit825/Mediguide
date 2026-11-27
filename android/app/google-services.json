@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "95542976201",
+    "project_id": "mediguide-ef01b",
+    "storage_bucket": "mediguide-ef01b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:95542976201:android:f31bee46fb3d917c31b718",
+        "android_client_info": {
+          "package_name": "com.example.mediguide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuombwNENJZ8ugFExSq61EjaQP1LDrZCI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
